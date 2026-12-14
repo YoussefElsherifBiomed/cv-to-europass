@@ -14,21 +14,24 @@ Give Claude any CV (PDF, Word, plain text, or an existing Europass PDF) and it g
 You choose the template and download the official PDF on the Europass site itself, where you can
 see all four templates with your own content.
 
-## What's in this repository
+## Download
 
-| Item | What it is |
-|---|---|
-| `cv-to-europass.skill` | The packaged skill. This is the file you install. |
-| `cv-to-europass/` | The skill's source: `SKILL.md`, `scripts/`, `references/`, `evals/` (test cases). |
+**[Download cv-to-europass.skill](https://github.com/YoussefElsherifBiomed/cv-to-europass/releases/latest/download/cv-to-europass.skill)**
+(latest release). This is the file you install.
+
+The `cv-to-europass/` folder in this repository is the skill's source: `SKILL.md`, `scripts/`,
+`references/` and `evals/` (test cases).
 
 ## Install
 
 ### In the Claude app (claude.ai, desktop or web)
 
-1. Make sure skills and code execution are turned on for your account
-   (Settings, then Capabilities). On a Team or Enterprise plan your admin may need to allow them.
-2. In the same place, find **Skills** and choose to upload a skill.
-3. Select `cv-to-europass.skill` (download it from this repository: open the file, then the download button).
+1. Turn on code execution: **Settings > Capabilities > Code execution and file creation** (called
+   **Create and edit files** in newer layouts). On a Team or Enterprise plan your admin may need to allow skills.
+2. Click **Plugins** in the sidebar, then **Add**, then **Upload plugin**, and choose the downloaded
+   `cv-to-europass.skill`. If your sidebar shows **Customize** instead: **Customize > Skills**, click **+**,
+   then **Create skill**, then **Upload a skill**.
+3. Make sure the skill is switched on under **Customize > Skills**.
 
 You can also open the `.skill` file's card in a Claude conversation and use its save button, if your
 organisation allows it.
