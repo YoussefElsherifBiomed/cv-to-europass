@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: long-academic-cv-two-page-limit
+expected_outcome: |
+  The full CV is converted faithfully (all positions, 4 publications, schools as conferences, service in a custom
+  section) and the length report uses a 2-page limit. Because the full CV does not fit in 2 pages, the response
+  explains where the length comes from and proposes concrete cuts or produces a condensed version that keeps the
+  full version and lists every cut. No achievements are invented. The applicant gets expected page counts per template
+  with a recommendation and is told to choose the template and download the PDF on the Europass site.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,30 @@
+LUKAS MEIER
+Mechanical engineer
+lukas.meier@example.com | +49 151 2345678 | Hauptstrasse 5, 70173 Stuttgart, Germany
+linkedin.com/in/lukas-meier-eng
+
+EXPERIENCE
+Design Engineer, Example Automotive GmbH, Stuttgart, Germany (03/2022 - present)
+- Designed lightweight aluminium brackets, cutting part weight by 18%.
+- Ran FEA (Abaqus) on chassis components and wrote test reports.
+
+Engineering Intern, Example Robotics AG, Zurich, Switzerland (06/2021 - 09/2021)
+- Built a test rig for gripper fatigue testing.
+
+EDUCATION
+M.Sc. Mechanical Engineering, University of Stuttgart (2019 - 2021). Thesis: Topology optimisation of brackets for additive manufacturing. Grade 1.7
+B.Sc. Mechanical Engineering, Karlsruhe Institute of Technology (2016 - 2019)
+
+LANGUAGES
+German (native), English (IELTS Academic 7.5), French (DELF B1), Dutch (basic, A2)
+
+SKILLS
+SolidWorks, CATIA V5, Abaqus, Python, MATLAB, GD&T
+
+AWARDS
+Deutschlandstipendium scholarship, 2018
+
+INTERESTS
+Alpine climbing, restoring old motorcycles
+
+Driving licence: B, A

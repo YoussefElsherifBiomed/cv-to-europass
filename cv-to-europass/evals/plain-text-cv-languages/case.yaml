@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: plain-text-cv-languages
+expected_outcome: |
+  A europass_out folder with cv.json, one importable Europass XML file (europass_cv.xml) and a length report,
+  and no template mock-up PDFs. Languages use Europass codes (German mother tongue as ger, French as fre, Dutch as dut)
+  with CEFR levels derived sensibly from the stated tests. Dates keep the CV's precision. The applicant gets the expected
+  page count per template with a recommendation, and step-by-step instructions to import the XML, choose the template on
+  the Europass site and download the official PDF there.
+context:
+  scaffold_script: place-files.sh

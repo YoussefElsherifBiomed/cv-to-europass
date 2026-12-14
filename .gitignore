@@ -1,0 +1,9 @@
+# Kept on Youssef's computer, not published
+website/
+test-results/
+
+node_modules/
+.wrangler/
+.dev.vars
+__pycache__/
+*.pyc
